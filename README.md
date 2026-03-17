@@ -6,10 +6,8 @@ This project replicates the modern UI of the Razorpay website to practice fronte
 ---
 ## 📸 Project Preview
 
-```
 ![Main UI1](assets/MainPage1.png)
 ![Main UI2](assets/MainPage2.png)
-```
 
 ---
 
